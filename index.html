@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Proposta de sistema inteligente de enquadramento e edição de fotos — pesquisa, solução e requisitos." />
+  <title>SmartFrame — Proposta de Produto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="SmartFrame — início">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">SmartFrame</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu-principal" id="nav-toggle">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#pesquisa" class="nav-link">Pesquisa</a></li>
+          <li><a href="#solucao" class="nav-link">Solução</a></li>
+          <li><a href="#requisitos" class="nav-link">Requisitos</a></li>
+          <li><a href="#mvp" class="nav-link nav-link--cta">Protótipo MVP</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <section id="inicio" class="hero section" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Proposta acadêmica · FIAP</p>
+          <h1 id="hero-title" class="hero-title">
+            Enquadramento inteligente <span class="text-gradient">antes</span> da foto
+          </h1>
+          <p class="hero-lead">
+            Sistema terceirizado que orienta ângulo e composição em tempo real, reduz retrabalho nas edições e respeita um limiar mínimo de confiança para qualquer sugestão automática.
+          </p>
+          <div class="hero-actions">
+            <a href="#mvp" class="btn btn--primary">Experimentar fluxo MVP</a>
+            <a href="#pesquisa" class="btn btn--ghost">Ver mapeamento de dores</a>
+          </div>
+          <dl class="hero-stats" aria-label="Destaques do projeto">
+            <div class="stat">
+              <dt class="stat-label">Foco da solução</dt>
+              <dd class="stat-value">Enquadramento</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Modo</dt>
+              <dd class="stat-value">Tempo real</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Offline</dt>
+              <dd class="stat-value">Sim</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-panel" role="presentation">
+          <div class="glass-card hero-card">
+            <p class="card-kicker">Visão do produto</p>
+            <ul class="checklist">
+              <li>Guias visuais na câmera</li>
+              <li>Feedback de posição instantâneo</li>
+              <li>Edição guiada pós-captura</li>
+              <li>Ações só com confiança ≥ mínimo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pesquisa" class="section section--alt" aria-labelledby="pesquisa-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">1 · Research</p>
+          <h2 id="pesquisa-title" class="section-title">Mapeamento de dores</h2>
+          <p class="section-intro">
+            O questionário do grupo revelou três frentes críticas. Dois primeiros tópicos exigiriam mudança na infraestrutura interna da câmera; o terceiro é viável com sistema integrado e terceirizado.
+          </p>
+        </header>
+
+        <ol class="pain-ranking" aria-label="Ranking das dores mapeadas">
+          <li class="pain-card pain-card--muted">
+            <span class="pain-rank" aria-hidden="true">1º</span>
+            <div class="pain-body">
+              <h3 class="pain-title">Foco</h3>
+              <p>Selfies e paisagens com foco errado ou lento; perda rápida de nitidez.</p>
+              <span class="tag tag--warn">Baixa viabilidade para o grupo</span>
+            </div>
+          </li>
+          <li class="pain-card pain-card--muted">
+            <span class="pain-rank" aria-hidden="true">2º</span>
+            <div class="pain-body">
+              <h3 class="pain-title">Qualidade da imagem</h3>
+              <p>Baixa definição, cores ruins e fotos borradas após a captura.</p>
+              <span class="tag tag--warn">Baixa viabilidade para o grupo</span>
+            </div>
+          </li>
+          <li class="pain-card pain-card--focus">
+            <span class="pain-rank pain-rank--accent" aria-hidden="true">3º</span>
+            <div class="pain-body">
+              <h3 class="pain-title">Enquadramento / ângulo</h3>
+              <p>Usuários sem expertise técnica: fotos tortas, falta de ajuda visual no posicionamento.</p>
+              <span class="tag tag--ok">Escopo viável — nosso diferencial</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="solucao" class="section" aria-labelledby="solucao-title">
+      <div class="container split">
+        <div class="split-copy">
+          <header class="section-header section-header--left">
+            <p class="eyebrow">2 · Value proposition</p>
+            <h2 id="solucao-title" class="section-title">Proposta de solução</h2>
+            <p class="section-intro">
+              O time observou o retrabalho nas edições posteriores. A proposta combina <strong>edição assistida</strong> (iluminação, saturação, sombreamento e outros) com uma etapa <strong>pré-captura</strong> para aprimorar enquadramento e ângulo.
+            </p>
+          </header>
+          <div class="timeline" role="list">
+            <div class="timeline-item" role="listitem">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <h3 class="timeline-title">Antes da foto</h3>
+              <p>O usuário opta por melhorar composição; o sistema sugere alinhamento e distância.</p>
+            </div>
+            <div class="timeline-item" role="listitem">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <h3 class="timeline-title">Depois da foto</h3>
+              <p>Seleção do que deseja ajustar, com presets e sliders simulados no protótipo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="split-visual">
+          <div class="bento">
+            <div class="bento-cell bento-cell--wide">
+              <p class="bento-label">Pré-captura</p>
+              <p class="bento-value">Guias + feedback em tempo real</p>
+            </div>
+            <div class="bento-cell">
+              <p class="bento-label">Edição</p>
+              <p class="bento-value">Luz · cor · sombra</p>
+            </div>
+            <div class="bento-cell">
+              <p class="bento-label">Confiança</p>
+              <p class="bento-value">Limiar mínimo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requisitos" class="section section--alt" aria-labelledby="req-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">3 · Requisitos</p>
+          <h2 id="req-title" class="section-title">Funcionais, não funcionais e regra de negócio</h2>
+        </header>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs-list" role="tablist" aria-label="Categorias de requisitos">
+            <button type="button" class="tab" role="tab" id="tab-func" aria-selected="true" aria-controls="panel-func" data-tab="func">Funcionais</button>
+            <button type="button" class="tab" role="tab" id="tab-nfunc" aria-selected="false" aria-controls="panel-nfunc" data-tab="nfunc">Não funcionais</button>
+            <button type="button" class="tab" role="tab" id="tab-rn" aria-selected="false" aria-controls="panel-rn" data-tab="rn">Regra de negócio</button>
+          </div>
+
+          <div id="panel-func" class="tab-panel" role="tabpanel" aria-labelledby="tab-func" data-panel="func">
+            <ul class="req-list">
+              <li>Identificar automaticamente elementos principais (rostos, objetos, horizonte).</li>
+              <li>Exibir guias visuais de enquadramento.</li>
+              <li>Fornecer feedback em tempo real (mover, alinhar, aproximar).</li>
+              <li>Detectar problemas críticos antes da captura (desfoque, baixa luz, desalinhamento).</li>
+              <li>Permitir captura automática opcional quando critérios ideais forem atingidos.</li>
+            </ul>
+          </div>
+          <div id="panel-nfunc" class="tab-panel is-hidden" role="tabpanel" aria-labelledby="tab-nfunc" hidden data-panel="nfunc">
+            <ul class="req-list">
+              <li>Operar em tempo real com baixa latência.</li>
+              <li>Funcionar offline, sem internet.</li>
+              <li>Manter desempenho estável, sem travamentos.</li>
+              <li>Baixo consumo de bateria em uso contínuo.</li>
+              <li>Compatível com dispositivos intermediários.</li>
+            </ul>
+          </div>
+          <div id="panel-rn" class="tab-panel is-hidden" role="tabpanel" aria-labelledby="tab-rn" hidden data-panel="rn">
+            <blockquote class="rule-callout">
+              <p>O sistema só exibe sugestões ou executa ações automáticas quando a <strong>confiança da análise</strong> atingir um nível mínimo definido.</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mvp" class="section mvp-section" aria-labelledby="mvp-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Protótipo</p>
+          <h2 id="mvp-title" class="section-title">Fluxo essencial do MVP</h2>
+          <p class="section-intro">
+            Simulação navegável: preferências antes da captura, visor com guias, checagem de confiança e pós-edição. Use teclado: <kbd>Tab</kbd> nos controles e <kbd>Enter</kbd> para confirmar.
+          </p>
+        </header>
+
+        <div class="mvp-shell">
+          <aside class="mvp-steps" aria-label="Etapas do fluxo">
+            <ol class="stepper" id="stepper">
+              <li class="stepper-item is-active" data-step="0"><button type="button" class="stepper-btn">1 · Preferências</button></li>
+              <li class="stepper-item" data-step="1"><button type="button" class="stepper-btn">2 · Visor &amp; guias</button></li>
+              <li class="stepper-item" data-step="2"><button type="button" class="stepper-btn">3 · Análise &amp; captura</button></li>
+              <li class="stepper-item" data-step="3"><button type="button" class="stepper-btn">4 · Edição rápida</button></li>
+            </ol>
+          </aside>
+
+          <div class="mvp-stage">
+            <div class="mvp-panel" data-mvp-panel="0">
+              <h3 class="mvp-heading">O que você quer otimizar antes da foto?</h3>
+              <fieldset class="field-group">
+                <legend class="sr-only">Aprimorar enquadramento</legend>
+                <label class="choice">
+                  <input type="checkbox" name="pref-frame" checked />
+                  <span class="choice-ui">Enquadramento e ângulo</span>
+                </label>
+                <label class="choice">
+                  <input type="checkbox" name="pref-hints" checked />
+                  <span class="choice-ui">Guias visuais na tela</span>
+                </label>
+                <label class="choice">
+                  <input type="checkbox" name="pref-auto" />
+                  <span class="choice-ui">Captura automática quando estiver “perfeito”</span>
+                </label>
+              </fieldset>
+              <p class="hint">Essas opções alinham o protótipo aos requisitos funcionais de guias, feedback e captura opcional.</p>
+            </div>
+
+            <div class="mvp-panel is-hidden" data-mvp-panel="1" hidden>
+              <h3 class="mvp-heading">Visor com guias (simulado)</h3>
+              <div class="camera-mock" role="img" aria-label="Simulação de câmera com grade de terços e linha de horizonte">
+                <div class="camera-overlay">
+                  <div class="grid-thirds" aria-hidden="true"></div>
+                  <div class="horizon-line" aria-hidden="true"></div>
+                  <div class="face-hint" aria-hidden="true"></div>
+                </div>
+                <p class="camera-caption">Elementos principais detectados: rosto · horizonte</p>
+              </div>
+              <div class="feedback-bar" id="position-feedback" role="status" aria-live="polite">
+                Ajuste a inclinação: alinhe a linha laranja ao horizonte.
+              </div>
+            </div>
+
+            <div class="mvp-panel is-hidden" data-mvp-panel="2" hidden>
+              <h3 class="mvp-heading">Confiança da análise</h3>
+              <label class="slider-label" for="confidence-range">Nível de confiança simulado</label>
+              <input type="range" id="confidence-range" class="range" min="0" max="100" value="42" aria-describedby="confidence-help" />
+              <p id="confidence-help" class="hint">Abaixo do mínimo (70%), sugestões e auto-captura ficam bloqueadas pela regra de negócio.</p>
+              <div class="confidence-meter" aria-hidden="true">
+                <div class="confidence-fill" id="confidence-fill"></div>
+              </div>
+              <p class="alert" id="confidence-alert" role="alert"></p>
+              <div class="mvp-actions-inline">
+                <button type="button" class="btn btn--primary" id="btn-capture" disabled>Capturar foto</button>
+                <button type="button" class="btn btn--ghost" id="btn-boost">Simular melhora de cena</button>
+              </div>
+            </div>
+
+            <div class="mvp-panel is-hidden" data-mvp-panel="3" hidden>
+              <h3 class="mvp-heading">Edição pós-captura</h3>
+              <p class="hint">Escolha um ajuste — valores são apenas demonstrativos.</p>
+              <div class="chips" role="group" aria-label="Tipo de edição">
+                <button type="button" class="chip is-selected" data-edit="luz">Iluminação</button>
+                <button type="button" class="chip" data-edit="sat">Saturação</button>
+                <button type="button" class="chip" data-edit="shadow">Sombreamento</button>
+              </div>
+              <div class="preview-wrap">
+                <div class="preview-photo" id="preview-photo" aria-label="Pré-visualização da foto com filtros aplicados"></div>
+              </div>
+              <label class="slider-label" for="edit-range">Intensidade</label>
+              <input type="range" id="edit-range" class="range" min="0" max="100" value="35" />
+            </div>
+
+            <div class="mvp-nav">
+              <button type="button" class="btn btn--ghost" id="mvp-prev" disabled>Anterior</button>
+              <button type="button" class="btn btn--primary" id="mvp-next">Próximo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="logo-mark logo-mark--sm" aria-hidden="true"></span> SmartFrame — apresentação da proposta</p>
+      <p class="footer-note">Protótipo front-end: HTML, CSS e JavaScript. Nenhum dado é enviado a servidores.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
